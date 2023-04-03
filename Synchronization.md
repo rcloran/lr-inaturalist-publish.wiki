@@ -10,7 +10,7 @@ To make things even more tricky, the iNaturalist web interface seems to remove t
 
 ## Mitigations
 
-### <a name="syncSearchIn" />"Only search for photos in"!?
+### "Only search for photos in"!?
 
 As you saw above, the limitations of the iNaturalist API make it tricky to find specific photos which match your iNaturalist observations. If you have a collection which contains the photos you've uploaded to iNaturalist you can have the synchronization only search in there to find potential matches. So, if you selected only one out of a burst of photos, you're much more likely to find the right photo.
 
