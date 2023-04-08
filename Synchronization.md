@@ -8,6 +8,10 @@ Many wildlife photographers will shoot bursts of photos, firing off a few photos
 
 To make things even more tricky, the iNaturalist web interface seems to remove the seconds value from photo timestamps when it constructs observation times. That means that every photo taken within the whole minute becomes a candidate to match.
 
+### Keywords
+
+If you don't have a root keyword set up, then keywords can't be properly kept up to date. When an identification changes on iNaturalist the plugin doesn't know which keywords are safe to remove, and so the "old" keyword won't be removed and you will end up with incorrect or maybe just duplicate (if an identification gets refined from, say, genus to species) keywords. If you do set a root keyword up, the plugin considers any changes within this root keyword to be safe to make.
+
 ## Mitigations
 
 ### "Only search for photos in"!?
