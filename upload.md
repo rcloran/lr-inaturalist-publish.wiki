@@ -7,6 +7,6 @@ Note that GPS metadata is controlled by the "Remove Location Info" checkbox, so 
 | Copyright Only                      |      |     |          | [link](example-metadata-copyright-only)        |
 | Copyright & Contact Info Only       |      |     |          | [link](example-metadata-copy-contact)          |
 | All Except Camera Raw Info          | ✓    | ✓   | ✓        | [link](example-metadata-all-exc-cam-raw)       | Contains more data than the next option |
-| All Except Camera & Camera Raw Info | ✓    | ✓   | ✓        | [link](example-metadata-all-exc-cam-n-cam-raw) | 
-| All Metadata                        | ✓    | ✓   | ✓        | [link](example-metadata-all)                   |
+| All Except Camera & Camera Raw Info | ✓    | ✓   | ✓        | [link](example-metadata-all-exc-cam-n-cam-raw) |
+| All Metadata                        | ✓    | ✓   | ✓        | [link](example-metadata-all)                   | Includes information about how the image was edited |
 
