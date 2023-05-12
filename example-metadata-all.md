@@ -1,4 +1,6 @@
-```
+Example metadata in a JPG exported from Lightroom using "All Metadata" in the metadata section of the export dialog. As reported by [exiftool](https://exiftool.org/). Bold items show differences from "All Except Camera Raw Info".
+
+<pre>
 ExifTool Version Number         : 12.60
 File Name                       : _DSC8527-all.jpg
 Directory                       : .
@@ -130,7 +132,7 @@ Document ID                     : xmp.did:6c89b462-9575-4b4e-8a97-8ba79857f36f
 Preserved File Name             : _DSC8527.ARW
 Original Document ID            : 1F6AA9AE61EA5F4F19DC9C8BC0B43B9A
 Instance ID                     : xmp.iid:6c89b462-9575-4b4e-8a97-8ba79857f36f
-Raw File Name                   : _DSC8527.ARW
+<b>Raw File Name                   : _DSC8527.ARW
 Version                         : 15.3
 Process Version                 : 11.0
 Color Temperature               : 5400
@@ -245,22 +247,22 @@ Crop Right                      : 0.664846
 Crop Angle                      : 0
 Crop Constrain To Warp          : 0
 Has Crop                        : True
-Already Applied                 : True
+Already Applied                 : True</b>
 Creator                         : Russell Cloran
 Title                           : Great Blue Heron
 Rights                          : R Cloran
 Description                     : This is a caption, just for testing.
 Subject                         : Animalia, Animals, Ardea, Ardea herodias, Ardeidae, Aves, Birds, Great Blue Heron, Great Herons, Herons, Egrets, and Bitterns, Pelecaniformes, Pelicans, Herons, Ibises, and Allies
-History Action                  : derived, saved
+<b>History Action                  : derived, saved
 History Parameters              : converted from image/x-sony-arw to image/jpeg, saved to new location
 History Instance ID             : xmp.iid:6c89b462-9575-4b4e-8a97-8ba79857f36f
 History When                    : 2023:05:12 08:49:46-07:00
 History Software Agent          : Adobe Photoshop Lightroom Classic 12.3 (Macintosh)
-History Changed                 : /
+History Changed                 : /</b>
 Derived From Document ID        : 1F6AA9AE61EA5F4F19DC9C8BC0B43B9A
 Derived From Original Document ID: 1F6AA9AE61EA5F4F19DC9C8BC0B43B9A
 Weighted Flat Subject           : Great Blue Heron, Ardea herodias, Great Herons, Ardea, Herons, Egrets, and Bitterns, Ardeidae, Pelicans, Herons, Ibises, and Allies, Pelecaniformes, Birds, Aves, Animals, Animalia
-Tone Curve PV2012               : 0, 0, 255, 255
+<b>Tone Curve PV2012               : 0, 0, 255, 255
 Tone Curve PV2012 Red           : 0, 0, 255, 255
 Tone Curve PV2012 Green         : 0, 0, 255, 255
 Tone Curve PV2012 Blue          : 0, 0, 255, 255
@@ -279,7 +281,7 @@ Look Parameters Look Table      : E1095149FDB39D7A057BAB208837E2E1
 Look Parameters Tone Curve PV2012: 0, 0, 22, 16, 40, 35, 127, 127, 224, 230, 240, 246, 255, 255
 Look Parameters Tone Curve PV2012 Red: 0, 0, 255, 255
 Look Parameters Tone Curve PV2012 Green: 0, 0, 255, 255
-Look Parameters Tone Curve PV2012 Blue: 0, 0, 255, 255
+Look Parameters Tone Curve PV2012 Blue: 0, 0, 255, 255</b>
 DCT Encode Version              : 100
 APP14 Flags 0                   : [14], Encoded with Blend=1 downsampling
 APP14 Flags 1                   : (none)
@@ -307,4 +309,4 @@ Focal Length                    : 400.0 mm (35 mm equivalent: 600.0 mm)
 Hyperfocal Distance             : 1125.03 m
 Light Value                     : 15.9
 Lens ID                         : FE 100-400mm F4.5-5.6 GM OSS
-```
+</pre>
