@@ -13,31 +13,24 @@ File Type                       : JPEG
 File Type Extension             : jpg
 MIME Type                       : image/jpeg
 Exif Byte Order                 : Little-endian (Intel, II)
-<b>
-Image Description               : This is a caption, just for testing.
+<b>Image Description               : This is a caption, just for testing.
 Make                            : SONY
-Camera Model Name               : ILCE-7RM4
-</b>
+Camera Model Name               : ILCE-7RM4</b>
 X Resolution                    : 240
 Y Resolution                    : 240
 Resolution Unit                 : inches
-<b>
-Software                        : Adobe Photoshop Lightroom Classic 12.3 (Macintosh)
-Modify Date                     : 2023:05:12 08:48:31
-</b>
+<b>Software                        : Adobe Photoshop Lightroom Classic 12.3 (Macintosh)
+Modify Date                     : 2023:05:12 08:48:31</b>
 Artist                          : Russell Cloran
 Copyright                       : R Cloran
-<b>
-Exposure Time                   : 1/1250
+<b>Exposure Time                   : 1/1250
 F Number                        : 7.1
 Exposure Program                : Aperture-priority AE
 ISO                             : 100
 Sensitivity Type                : Recommended Exposure Index
-Recommended Exposure Index      : 100
-</b>
+Recommended Exposure Index      : 100</b>
 Exif Version                    : 0231
-<b>
-Date/Time Original              : 2023:05:08 17:17:54
+<b>Date/Time Original              : 2023:05:08 17:17:54
 Create Date                     : 2023:05:08 17:17:54
 Offset Time                     : -07:00
 Offset Time Original            : -07:00
@@ -50,11 +43,9 @@ Max Aperture Value              : 5.6
 Metering Mode                   : Multi-segment
 Light Source                    : Unknown
 Flash                           : Off, Did not fire
-Focal Length                    : 400.0 mm
-</b>
+Focal Length                    : 400.0 mm</b>
 Color Space                     : sRGB
-<b>
-Focal Plane X Resolution        : 2662.184875
+<b>Focal Plane X Resolution        : 2662.184875
 Focal Plane Y Resolution        : 2662.184875
 Focal Plane Resolution Unit     : cm
 File Source                     : Digital Camera
@@ -69,8 +60,7 @@ Contrast                        : Normal
 Saturation                      : Normal
 Sharpness                       : Normal
 Lens Info                       : 100-400mm f/4.5-5.6
-Lens Model                      : FE 100-400mm F4.5-5.6 GM OSS
-</b>
+Lens Model                      : FE 100-400mm F4.5-5.6 GM OSS</b>
 Compression                     : JPEG (old-style)
 Thumbnail Offset                : 1104
 Thumbnail Length                : 20391
@@ -80,12 +70,10 @@ Current IPTC Digest             : fb668f11d78e0bff576353dbef7365a4
 Coded Character Set             : UTF8
 Application Record Version      : 4
 Object Name                     : Great Blue Heron
-<b>
-Keywords                        : Animalia, Animals, Ardea, Ardea herodias, Ardeidae, Aves, Birds, Great Blue Heron, Great Herons, Herons, Egrets, and Bitterns, Pelecaniformes, Pelicans, Herons, Ibises, and Allies
+<b>Keywords                        : Animalia, Animals, Ardea, Ardea herodias, Ardeidae, Aves, Birds, Great Blue Heron, Great Herons, Herons, Egrets, and Bitterns, Pelecaniformes, Pelicans, Herons, Ibises, and Allies
 Time Created                    : 17:17:54-07:00
 Digital Creation Date           : 2023:05:08
-Digital Creation Time           : 17:17:54-07:00
-</b>
+Digital Creation Time           : 17:17:54-07:00</b>
 By-line                         : Russell Cloran
 Copyright Notice                : R Cloran
 <b>Caption-Abstract                : This is a caption, just for testing.</b>
@@ -131,8 +119,7 @@ Red Tone Reproduction Curve     : (Binary data 2060 bytes, use -b option to extr
 Green Tone Reproduction Curve   : (Binary data 2060 bytes, use -b option to extract)
 Blue Tone Reproduction Curve    : (Binary data 2060 bytes, use -b option to extract)
 XMP Toolkit                     : Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00
-<b>
-Creator Tool                    : Adobe Photoshop Lightroom Classic 12.3 (Macintosh)
+<b>Creator Tool                    : Adobe Photoshop Lightroom Classic 12.3 (Macintosh)
 Metadata Date                   : 2023:05:12 08:48:31-07:00
 Format                          : image/jpeg
 Lens                            : FE 100-400mm F4.5-5.6 GM OSS
@@ -142,20 +129,17 @@ Lateral Chromatic Aberration Correction Already Applied: True
 Vignette Correction Already Applied: True
 Date Created                    : 2023:05:08 17:17:54-07:00
 Document ID                     : xmp.did:ad56c82e-164f-4ffa-8ed5-9d552a4cfc3d
-Preserved File Name             : _DSC8527.ARW
-</b>
+Preserved File Name             : _DSC8527.ARW</b>
 Original Document ID            : 1F6AA9AE61EA5F4F19DC9C8BC0B43B9A
 Instance ID                     : xmp.iid:ad56c82e-164f-4ffa-8ed5-9d552a4cfc3d
 Creator                         : Russell Cloran
 Title                           : Great Blue Heron
 Rights                          : R Cloran
-<b>
-Description                     : This is a caption, just for testing.
+<b>Description                     : This is a caption, just for testing.
 Subject                         : Animalia, Animals, Ardea, Ardea herodias, Ardeidae, Aves, Birds, Great Blue Heron, Great Herons, Herons, Egrets, and Bitterns, Pelecaniformes, Pelicans, Herons, Ibises, and Allies
 Derived From Document ID        : 1F6AA9AE61EA5F4F19DC9C8BC0B43B9A
 Derived From Original Document ID: 1F6AA9AE61EA5F4F19DC9C8BC0B43B9A
-Weighted Flat Subject           : Great Blue Heron, Ardea herodias, Great Herons, Ardea, Herons, Egrets, and Bitterns, Ardeidae, Pelicans, Herons, Ibises, and Allies, Pelecaniformes, Birds, Aves, Animals, Animalia
-</b>
+Weighted Flat Subject           : Great Blue Heron, Ardea herodias, Great Herons, Ardea, Herons, Egrets, and Bitterns, Ardeidae, Pelicans, Herons, Ibises, and Allies, Pelecaniformes, Birds, Aves, Animals, Animalia</b>
 DCT Encode Version              : 100
 APP14 Flags 0                   : [14], Encoded with Blend=1 downsampling
 APP14 Flags 1                   : (none)
@@ -169,22 +153,18 @@ Y Cb Cr Sub Sampling            : YCbCr4:4:4 (1 1)
 <b>Aperture                        : 7.1</b>
 Image Size                      : 1280x1600
 Megapixels                      : 2.0
-<b>
-Scale Factor To 35 mm Equivalent: 1.5
+<b>Scale Factor To 35 mm Equivalent: 1.5
 Shutter Speed                   : 1/1250
 Create Date                     : 2023:05:08 17:17:54-07:00
 Date/Time Original              : 2023:05:08 17:17:54-07:00
-Modify Date                     : 2023:05:12 08:48:31-07:00
-</b>
+Modify Date                     : 2023:05:12 08:48:31-07:00</b>
 Thumbnail Image                 : (Binary data 20391 bytes, use -b option to extract)
-<b>
-Date/Time Created               : 2023:05:08 17:17:54-07:00
+<b>Date/Time Created               : 2023:05:08 17:17:54-07:00
 Digital Creation Date/Time      : 2023:05:08 17:17:54-07:00
 Circle Of Confusion             : 0.020 mm
 Field Of View                   : 3.4 deg
 Focal Length                    : 400.0 mm (35 mm equivalent: 600.0 mm)
 Hyperfocal Distance             : 1125.03 m
 Light Value                     : 15.9
-Lens ID                         : FE 100-400mm F4.5-5.6 GM OSS
-</b>
+Lens ID                         : FE 100-400mm F4.5-5.6 GM OSS</b>
 </pre>
