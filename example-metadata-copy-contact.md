@@ -1,4 +1,4 @@
-Example metadata in a JPG exported from Lightroom using "Copyright & Contact Info Only" in the metadata section of the export dialog. As reported by [exiftool](https://exiftool.org/). Bold items show differences from "Copyright Only".
+Example metadata in a JPG exported from Lightroom using "Copyright & Contact Info Only" in the metadata section of the export dialog. As reported by [exiftool](https://exiftool.org/). Bold items show differences from "Copyright Only". Your camera's metadata may differ from this.
 
 <pre>
 ExifTool Version Number         : 12.60
