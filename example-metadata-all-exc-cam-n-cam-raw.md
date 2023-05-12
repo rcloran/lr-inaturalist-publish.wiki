@@ -1,4 +1,6 @@
-```
+Example metadata in a JPG exported from Lightroom using "All Except Camera & Camera Raw Info" in the metadata section of the export dialog. As reported by [exiftool](https://exiftool.org/). Bold items show differences from "Copyright & Contact Info Only".
+
+<pre>
 ExifTool Version Number         : 12.60
 File Name                       : _DSC8527-all-exc-cam-n-cam-raw.jpg
 Directory                       : .
@@ -11,20 +13,20 @@ File Type                       : JPEG
 File Type Extension             : jpg
 MIME Type                       : image/jpeg
 Exif Byte Order                 : Little-endian (Intel, II)
-Image Description               : This is a caption, just for testing.
+<b>Image Description               : This is a caption, just for testing.</b>
 X Resolution                    : 240
 Y Resolution                    : 240
 Resolution Unit                 : inches
-Software                        : Adobe Photoshop Lightroom Classic 12.3 (Macintosh)
-Modify Date                     : 2023:05:12 08:49:17
+<b>Software                        : Adobe Photoshop Lightroom Classic 12.3 (Macintosh)
+Modify Date                     : 2023:05:12 08:49:17</b>
 Artist                          : Russell Cloran
 Copyright                       : R Cloran
 Exif Version                    : 0231
-Date/Time Original              : 2023:05:08 17:17:54
+<b>Date/Time Original              : 2023:05:08 17:17:54
 Create Date                     : 2023:05:08 17:17:54
 Offset Time                     : -07:00
 Offset Time Original            : -07:00
-Offset Time Digitized           : -07:00
+Offset Time Digitized           : -07:00</b>
 Color Space                     : sRGB
 Compression                     : JPEG (old-style)
 Thumbnail Offset                : 542
@@ -35,13 +37,13 @@ Current IPTC Digest             : fb668f11d78e0bff576353dbef7365a4
 Coded Character Set             : UTF8
 Application Record Version      : 4
 Object Name                     : Great Blue Heron
-Keywords                        : Animalia, Animals, Ardea, Ardea herodias, Ardeidae, Aves, Birds, Great Blue Heron, Great Herons, Herons, Egrets, and Bitterns, Pelecaniformes, Pelicans, Herons, Ibises, and Allies
+<b>Keywords                        : Animalia, Animals, Ardea, Ardea herodias, Ardeidae, Aves, Birds, Great Blue Heron, Great Herons, Herons, Egrets, and Bitterns, Pelecaniformes, Pelicans, Herons, Ibises, and Allies
 Time Created                    : 17:17:54-07:00
 Digital Creation Date           : 2023:05:08
-Digital Creation Time           : 17:17:54-07:00
+Digital Creation Time           : 17:17:54-07:00</b>
 By-line                         : Russell Cloran
 Copyright Notice                : R Cloran
-Caption-Abstract                : This is a caption, just for testing.
+<b>Caption-Abstract                : This is a caption, just for testing.</b>
 Photoshop Thumbnail             : (Binary data 20391 bytes, use -b option to extract)
 IPTC Digest                     : fb668f11d78e0bff576353dbef7365a4
 Profile CMM Type                : Linotronic
@@ -84,22 +86,22 @@ Red Tone Reproduction Curve     : (Binary data 2060 bytes, use -b option to extr
 Green Tone Reproduction Curve   : (Binary data 2060 bytes, use -b option to extract)
 Blue Tone Reproduction Curve    : (Binary data 2060 bytes, use -b option to extract)
 XMP Toolkit                     : Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00
-Creator Tool                    : Adobe Photoshop Lightroom Classic 12.3 (Macintosh)
+<b>Creator Tool                    : Adobe Photoshop Lightroom Classic 12.3 (Macintosh)
 Metadata Date                   : 2023:05:12 08:49:17-07:00
 Format                          : image/jpeg
 Date Created                    : 2023:05:08 17:17:54-07:00
 Document ID                     : xmp.did:7c19ad77-46d9-4b33-b48b-7cdecc13cb81
-Preserved File Name             : _DSC8527.ARW
+Preserved File Name             : _DSC8527.ARW</b>
 Original Document ID            : 1F6AA9AE61EA5F4F19DC9C8BC0B43B9A
 Instance ID                     : xmp.iid:7c19ad77-46d9-4b33-b48b-7cdecc13cb81
 Creator                         : Russell Cloran
 Title                           : Great Blue Heron
-Rights                          : R Cloran
+<b>Rights                          : R Cloran
 Description                     : This is a caption, just for testing.
 Subject                         : Animalia, Animals, Ardea, Ardea herodias, Ardeidae, Aves, Birds, Great Blue Heron, Great Herons, Herons, Egrets, and Bitterns, Pelecaniformes, Pelicans, Herons, Ibises, and Allies
 Derived From Document ID        : 1F6AA9AE61EA5F4F19DC9C8BC0B43B9A
 Derived From Original Document ID: 1F6AA9AE61EA5F4F19DC9C8BC0B43B9A
-Weighted Flat Subject           : Great Blue Heron, Ardea herodias, Great Herons, Ardea, Herons, Egrets, and Bitterns, Ardeidae, Pelicans, Herons, Ibises, and Allies, Pelecaniformes, Birds, Aves, Animals, Animalia
+Weighted Flat Subject           : Great Blue Heron, Ardea herodias, Great Herons, Ardea, Herons, Egrets, and Bitterns, Ardeidae, Pelicans, Herons, Ibises, and Allies, Pelecaniformes, Birds, Aves, Animals, Animalia</b>
 DCT Encode Version              : 100
 APP14 Flags 0                   : [14], Encoded with Blend=1 downsampling
 APP14 Flags 1                   : (none)
@@ -112,10 +114,10 @@ Color Components                : 3
 Y Cb Cr Sub Sampling            : YCbCr4:4:4 (1 1)
 Image Size                      : 1280x1600
 Megapixels                      : 2.0
-Create Date                     : 2023:05:08 17:17:54-07:00
+<b>Create Date                     : 2023:05:08 17:17:54-07:00
 Date/Time Original              : 2023:05:08 17:17:54-07:00
-Modify Date                     : 2023:05:12 08:49:17-07:00
+Modify Date                     : 2023:05:12 08:49:17-07:00</b>
 Thumbnail Image                 : (Binary data 20391 bytes, use -b option to extract)
-Date/Time Created               : 2023:05:08 17:17:54-07:00
-Digital Creation Date/Time      : 2023:05:08 17:17:54-07:00
-```
+<b>Date/Time Created               : 2023:05:08 17:17:54-07:00
+Digital Creation Date/Time      : 2023:05:08 17:17:54-07:00</b>
+</pre>
