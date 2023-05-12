@@ -1,4 +1,6 @@
-```
+Example metadata in a JPG exported from Lightroom using "Copyright & Contact Info Only" in the metadata section of the export dialog. As reported by [exiftool](https://exiftool.org/). Bold items show differences from "Copyright Only".
+
+<pre>
 ExifTool Version Number         : 12.60
 File Name                       : _DSC8527-copy-contact.jpg
 Directory                       : .
@@ -14,7 +16,7 @@ Exif Byte Order                 : Little-endian (Intel, II)
 X Resolution                    : 240
 Y Resolution                    : 240
 Resolution Unit                 : inches
-Artist                          : Russell Cloran
+<b>Artist                          : Russell Cloran</b>
 Copyright                       : R Cloran
 Exif Version                    : 0231
 Color Space                     : sRGB
@@ -26,8 +28,8 @@ Displayed Units Y               : inches
 Current IPTC Digest             : 5ce54e5b61861042e7129bcae9182a43
 Coded Character Set             : UTF8
 Application Record Version      : 4
-Object Name                     : Great Blue Heron
-By-line                         : Russell Cloran
+<b>Object Name                     : Great Blue Heron</b>
+<b>By-line                         : Russell Cloran</b>
 Copyright Notice                : R Cloran
 Photoshop Thumbnail             : (Binary data 20391 bytes, use -b option to extract)
 IPTC Digest                     : 5ce54e5b61861042e7129bcae9182a43
@@ -76,8 +78,8 @@ Document ID                     : xmp.did:ae62391e-0a65-41e9-91ed-8b0e18818d3b
 Instance ID                     : xmp.iid:ae62391e-0a65-41e9-91ed-8b0e18818d3b
 Metadata Date                   : 2023:05:12 08:47:57-07:00
 Rights                          : R Cloran
-Creator                         : Russell Cloran
-Title                           : Great Blue Heron
+<b>Creator                         : Russell Cloran</b>
+<b>Title                           : Great Blue Heron</b>
 DCT Encode Version              : 100
 APP14 Flags 0                   : [14], Encoded with Blend=1 downsampling
 APP14 Flags 1                   : (none)
@@ -91,4 +93,4 @@ Y Cb Cr Sub Sampling            : YCbCr4:4:4 (1 1)
 Image Size                      : 1280x1600
 Megapixels                      : 2.0
 Thumbnail Image                 : (Binary data 20391 bytes, use -b option to extract)
-```
+</pre>
