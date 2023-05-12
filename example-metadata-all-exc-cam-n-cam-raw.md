@@ -1,13 +1,13 @@
-Example metadata in a JPG exported from Lightroom using "All Except Camera & Camera Raw Info" in the metadata section of the export dialog. As reported by [exiftool](https://exiftool.org/). Bold items show differences from "Copyright & Contact Info Only".
+Example metadata in a JPG exported from Lightroom using "All Except Camera & Camera Raw Info" in the metadata section of the export dialog. As reported by [exiftool](https://exiftool.org/). Bold items show differences from "Copyright & Contact Info Only". Your camera's metadata may differ from this.
 
 <pre>
 ExifTool Version Number         : 12.60
 File Name                       : _DSC8527-all-exc-cam-n-cam-raw.jpg
 Directory                       : .
 File Size                       : 1122 kB
-File Modification Date/Time     : 2023:05:12 08:49:17-07:00
-File Access Date/Time           : 2023:05:12 08:49:32-07:00
-File Inode Change Date/Time     : 2023:05:12 08:49:31-07:00
+File Modification Date/Time     : 2023:05:12 09:34:39-07:00
+File Access Date/Time           : 2023:05:12 09:34:45-07:00
+File Inode Change Date/Time     : 2023:05:12 09:34:43-07:00
 File Permissions                : -rw-r--r--
 File Type                       : JPEG
 File Type Extension             : jpg
@@ -18,7 +18,7 @@ X Resolution                    : 240
 Y Resolution                    : 240
 Resolution Unit                 : inches
 <b>Software                        : Adobe Photoshop Lightroom Classic 12.3 (Macintosh)
-Modify Date                     : 2023:05:12 08:49:17</b>
+Modify Date                     : 2023:05:12 09:34:39</b>
 Artist                          : Russell Cloran
 Copyright                       : R Cloran
 Exif Version                    : 0231
@@ -28,12 +28,21 @@ Offset Time                     : -07:00
 Offset Time Original            : -07:00
 Offset Time Digitized           : -07:00</b>
 Color Space                     : sRGB
+GPS Version ID                  : 2.3.0.0
+GPS Latitude Ref                : North
+GPS Longitude Ref               : West
+GPS Time Stamp                  : 00:17:55
+GPS Status                      : Measurement Active
+GPS Measure Mode                : 2-Dimensional Measurement
+GPS Map Datum                   : WGS-84
+GPS Date Stamp                  : 2023:05:09
+GPS Differential                : No Correction
 Compression                     : JPEG (old-style)
-Thumbnail Offset                : 542
+Thumbnail Offset                : 784
 Thumbnail Length                : 20391
 Displayed Units X               : inches
 Displayed Units Y               : inches
-Current IPTC Digest             : fb668f11d78e0bff576353dbef7365a4
+Current IPTC Digest             : 5a8fce738d94b9776826ea8acc05faff
 Coded Character Set             : UTF8
 Application Record Version      : 4
 Object Name                     : Great Blue Heron
@@ -42,10 +51,14 @@ Time Created                    : 17:17:54-07:00
 Digital Creation Date           : 2023:05:08
 Digital Creation Time           : 17:17:54-07:00</b>
 By-line                         : Russell Cloran
+<b>Sub-location                    : Lakewood
+Province-State                  : California
+Country-Primary Location Code   : US
+Country-Primary Location Name   : United States</b>
 Copyright Notice                : R Cloran
 <b>Caption-Abstract                : This is a caption, just for testing.</b>
 Photoshop Thumbnail             : (Binary data 20391 bytes, use -b option to extract)
-IPTC Digest                     : fb668f11d78e0bff576353dbef7365a4
+IPTC Digest                     : 5a8fce738d94b9776826ea8acc05faff
 Profile CMM Type                : Linotronic
 Profile Version                 : 2.1.0
 Profile Class                   : Display Device Profile
@@ -87,17 +100,22 @@ Green Tone Reproduction Curve   : (Binary data 2060 bytes, use -b option to extr
 Blue Tone Reproduction Curve    : (Binary data 2060 bytes, use -b option to extract)
 XMP Toolkit                     : Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00
 <b>Creator Tool                    : Adobe Photoshop Lightroom Classic 12.3 (Macintosh)
-Metadata Date                   : 2023:05:12 08:49:17-07:00
+Metadata Date                   : 2023:05:12 09:34:39-07:00
 Format                          : image/jpeg
 Date Created                    : 2023:05:08 17:17:54-07:00
-Document ID                     : xmp.did:7c19ad77-46d9-4b33-b48b-7cdecc13cb81
+City                            : Sunnyvale
+State                           : California
+Country                         : United States
+Document ID                     : xmp.did:5655f875-58ea-43f4-8701-b7e8bc984a47
 Preserved File Name             : _DSC8527.ARW</b>
 Original Document ID            : 1F6AA9AE61EA5F4F19DC9C8BC0B43B9A
-Instance ID                     : xmp.iid:7c19ad77-46d9-4b33-b48b-7cdecc13cb81
+Instance ID                     : xmp.iid:5655f875-58ea-43f4-8701-b7e8bc984a47
+<b>Location                        : Lakewood
+Country Code                    : US</b>
 Creator                         : Russell Cloran
 Title                           : Great Blue Heron
-<b>Rights                          : R Cloran
-Description                     : This is a caption, just for testing.
+Rights                          : R Cloran
+<b>Description                     : This is a caption, just for testing.
 Subject                         : Animalia, Animals, Ardea, Ardea herodias, Ardeidae, Aves, Birds, Great Blue Heron, Great Herons, Herons, Egrets, and Bitterns, Pelecaniformes, Pelicans, Herons, Ibises, and Allies
 Derived From Document ID        : 1F6AA9AE61EA5F4F19DC9C8BC0B43B9A
 Derived From Original Document ID: 1F6AA9AE61EA5F4F19DC9C8BC0B43B9A
@@ -116,8 +134,12 @@ Image Size                      : 1280x1600
 Megapixels                      : 2.0
 <b>Create Date                     : 2023:05:08 17:17:54-07:00
 Date/Time Original              : 2023:05:08 17:17:54-07:00
-Modify Date                     : 2023:05:12 08:49:17-07:00</b>
+Modify Date                     : 2023:05:12 09:34:39-07:00</b>
 Thumbnail Image                 : (Binary data 20391 bytes, use -b option to extract)
-<b>Date/Time Created               : 2023:05:08 17:17:54-07:00
-Digital Creation Date/Time      : 2023:05:08 17:17:54-07:00</b>
+<b>GPS Date/Time                   : 2023:05:09 00:17:55Z
+GPS Latitude                    : 37 deg 24' 53.96" N
+GPS Longitude                   : 122 deg 0' 13.56" W
+Date/Time Created               : 2023:05:08 17:17:54-07:00
+Digital Creation Date/Time      : 2023:05:08 17:17:54-07:00
+GPS Position                    : 37 deg 24' 53.96" N, 122 deg 0' 13.56" W</b>
 </pre>
