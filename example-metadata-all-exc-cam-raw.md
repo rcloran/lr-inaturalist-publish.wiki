@@ -1,6 +1,6 @@
 Example metadata in a JPG exported from Lightroom using "All Except Camera Raw Info" in the metadata section of the export dialog. As reported by [exiftool](https://exiftool.org/). Bold items show differences from "Copyright & Contact Info Only".
 
-```
+<pre>
 ExifTool Version Number         : 12.60
 File Name                       : _DSC8527-all-exc-cam-raw.jpg
 Directory                       : .
@@ -187,4 +187,4 @@ Hyperfocal Distance             : 1125.03 m
 Light Value                     : 15.9
 Lens ID                         : FE 100-400mm F4.5-5.6 GM OSS
 </b>
-```
+</pre>
