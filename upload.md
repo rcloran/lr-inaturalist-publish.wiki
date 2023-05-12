@@ -9,7 +9,8 @@ iNaturalist will automatically downsize any image with a long edge longer than 2
 
 ## Metadata
 <img src="https://github.com/rcloran/lr-inaturalist-publish/assets/1019877/1ff95bed-1963-4920-a7eb-b80fc49b41ab" align="right" width="457px" />
-The recommended settings are "All Except Camera & Camera Raw Info", with "Remove Location Info" unchecked. This will upload the smallest amount of metadata to iNaturalist that includes everything that is needed for a research grade observation, without you having to manually add the metadata to the observation.<br style="clear: both"/>
+The recommended settings are "All Except Camera & Camera Raw Info", with "Remove Location Info" unchecked. This will upload the smallest amount of metadata to iNaturalist that includes everything that is needed for a research grade observation, without you having to manually add the metadata to the observation.
+
 
 Note that GPS metadata is controlled by the "Remove Location Info" checkbox, so it is possible to create an export without GPS info even for the settings with a check under GPS.
 
