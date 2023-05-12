@@ -4,10 +4,10 @@ Example metadata in a JPG exported from Lightroom using "All Except Camera Raw I
 ExifTool Version Number         : 12.60
 File Name                       : _DSC8527-all-exc-cam-raw.jpg
 Directory                       : .
-File Size                       : 1126 kB
-File Modification Date/Time     : 2023:05:12 08:48:31-07:00
-File Access Date/Time           : 2023:05:12 08:49:04-07:00
-File Inode Change Date/Time     : 2023:05:12 08:49:02-07:00
+File Size                       : 1127 kB
+File Modification Date/Time     : 2023:05:12 09:34:09-07:00
+File Access Date/Time           : 2023:05:12 09:34:35-07:00
+File Inode Change Date/Time     : 2023:05:12 09:34:33-07:00
 File Permissions                : -rw-r--r--
 File Type                       : JPEG
 File Type Extension             : jpg
@@ -20,7 +20,7 @@ X Resolution                    : 240
 Y Resolution                    : 240
 Resolution Unit                 : inches
 <b>Software                        : Adobe Photoshop Lightroom Classic 12.3 (Macintosh)
-Modify Date                     : 2023:05:12 08:48:31</b>
+Modify Date                     : 2023:05:12 09:34:09</b>
 Artist                          : Russell Cloran
 Copyright                       : R Cloran
 <b>Exposure Time                   : 1/1250
@@ -60,13 +60,22 @@ Contrast                        : Normal
 Saturation                      : Normal
 Sharpness                       : Normal
 Lens Info                       : 100-400mm f/4.5-5.6
-Lens Model                      : FE 100-400mm F4.5-5.6 GM OSS</b>
+Lens Model                      : FE 100-400mm F4.5-5.6 GM OSS
+GPS Version ID                  : 2.3.0.0
+GPS Latitude Ref                : North
+GPS Longitude Ref               : West
+GPS Time Stamp                  : 00:17:55
+GPS Status                      : Measurement Active
+GPS Measure Mode                : 2-Dimensional Measurement
+GPS Map Datum                   : WGS-84
+GPS Date Stamp                  : 2023:05:09
+GPS Differential                : No Correction</b>
 Compression                     : JPEG (old-style)
-Thumbnail Offset                : 1104
+Thumbnail Offset                : 1346
 Thumbnail Length                : 20391
 Displayed Units X               : inches
 Displayed Units Y               : inches
-Current IPTC Digest             : fb668f11d78e0bff576353dbef7365a4
+Current IPTC Digest             : 5a8fce738d94b9776826ea8acc05faff
 Coded Character Set             : UTF8
 Application Record Version      : 4
 Object Name                     : Great Blue Heron
@@ -75,10 +84,14 @@ Time Created                    : 17:17:54-07:00
 Digital Creation Date           : 2023:05:08
 Digital Creation Time           : 17:17:54-07:00</b>
 By-line                         : Russell Cloran
+<b>Sub-location                    : Lakewood
+Province-State                  : California
+Country-Primary Location Code   : US
+Country-Primary Location Name   : United States</b>
 Copyright Notice                : R Cloran
 <b>Caption-Abstract                : This is a caption, just for testing.</b>
 Photoshop Thumbnail             : (Binary data 20391 bytes, use -b option to extract)
-IPTC Digest                     : fb668f11d78e0bff576353dbef7365a4
+IPTC Digest                     : 5a8fce738d94b9776826ea8acc05faff
 Profile CMM Type                : Linotronic
 Profile Version                 : 2.1.0
 Profile Class                   : Display Device Profile
@@ -120,7 +133,7 @@ Green Tone Reproduction Curve   : (Binary data 2060 bytes, use -b option to extr
 Blue Tone Reproduction Curve    : (Binary data 2060 bytes, use -b option to extract)
 XMP Toolkit                     : Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00
 <b>Creator Tool                    : Adobe Photoshop Lightroom Classic 12.3 (Macintosh)
-Metadata Date                   : 2023:05:12 08:48:31-07:00
+Metadata Date                   : 2023:05:12 09:34:09-07:00
 Format                          : image/jpeg
 Lens                            : FE 100-400mm F4.5-5.6 GM OSS
 Lens Distort Info               : 1064195296/1073741824 9555677/1073741824 -267149/1073741824 224186/1073741824
@@ -128,10 +141,15 @@ Distortion Correction Already Applied: True
 Lateral Chromatic Aberration Correction Already Applied: True
 Vignette Correction Already Applied: True
 Date Created                    : 2023:05:08 17:17:54-07:00
-Document ID                     : xmp.did:ad56c82e-164f-4ffa-8ed5-9d552a4cfc3d
+City                            : Sunnyvale
+State                           : California
+Country                         : United States
+Document ID                     : xmp.did:22c5b390-e979-411e-9743-db7f984ca965
 Preserved File Name             : _DSC8527.ARW</b>
 Original Document ID            : 1F6AA9AE61EA5F4F19DC9C8BC0B43B9A
-Instance ID                     : xmp.iid:ad56c82e-164f-4ffa-8ed5-9d552a4cfc3d
+Instance ID                     : xmp.iid:22c5b390-e979-411e-9743-db7f984ca965
+<b>Location                        : Lakewood
+Country Code                    : US</b>
 Creator                         : Russell Cloran
 Title                           : Great Blue Heron
 Rights                          : R Cloran
@@ -157,13 +175,17 @@ Megapixels                      : 2.0
 Shutter Speed                   : 1/1250
 Create Date                     : 2023:05:08 17:17:54-07:00
 Date/Time Original              : 2023:05:08 17:17:54-07:00
-Modify Date                     : 2023:05:12 08:48:31-07:00</b>
+Modify Date                     : 2023:05:12 09:34:09-07:00</b>
 Thumbnail Image                 : (Binary data 20391 bytes, use -b option to extract)
-<b>Date/Time Created               : 2023:05:08 17:17:54-07:00
+<b>GPS Date/Time                   : 2023:05:09 00:17:55Z
+GPS Latitude                    : 37 deg 24' 53.96" N
+GPS Longitude                   : 122 deg 0' 13.56" W
+Date/Time Created               : 2023:05:08 17:17:54-07:00
 Digital Creation Date/Time      : 2023:05:08 17:17:54-07:00
 Circle Of Confusion             : 0.020 mm
 Field Of View                   : 3.4 deg
 Focal Length                    : 400.0 mm (35 mm equivalent: 600.0 mm)
+GPS Position                    : 37 deg 24' 53.96" N, 122 deg 0' 13.56" W
 Hyperfocal Distance             : 1125.03 m
 Light Value                     : 15.9
 Lens ID                         : FE 100-400mm F4.5-5.6 GM OSS</b>
