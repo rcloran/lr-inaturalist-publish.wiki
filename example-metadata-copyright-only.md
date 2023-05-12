@@ -1,3 +1,5 @@
+Example metadata in a JPG exported from Lightroom using "Copyright Only" in the metadata section of the export dialog. As reported by [exiftool](https://exiftool.org/).
+
 ```
 ExifTool Version Number         : 12.60
 File Name                       : _DSC8527-copyright-only.jpg
