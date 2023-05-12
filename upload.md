@@ -1,7 +1,7 @@
 The settings of a publish service are almost the same as a normal export from Lightroom, and you can use many of the same options.
 
 <img src="https://github.com/rcloran/lr-inaturalist-publish/assets/1019877/866b6da7-f0e4-4877-90c3-fa999f70c7d1" width="270px" align="right" />
-After saving changes to the edit settings Lightroom will prompt you to re-publish all of your images. **I highly recommend not doing this**. Unfortunately there's no way for a publish plugin to stop Lightroom from showing this prompt. If you accidentally do this, you can right click images in the "Modified Photos to Re-Publish" section of the publish collection, and select "Mark as Up-To-Date".
+After saving changes to the edit settings Lightroom will prompt you to re-publish all of your images. *I highly recommend not doing this*. Unfortunately there's no way for a publish plugin to stop Lightroom from showing this prompt. If you accidentally do this, you can right click images in the "Modified Photos to Re-Publish" section of the publish collection, and select "Mark as Up-To-Date".
 
 ## <div style="clear: both"></div>Image sizing
 
