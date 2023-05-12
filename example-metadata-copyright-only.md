@@ -14,7 +14,7 @@ Exif Byte Order                 : Little-endian (Intel, II)
 X Resolution                    : 240
 Y Resolution                    : 240
 Resolution Unit                 : inches
-Copyright                       : Russell Cloran
+Copyright                       : R Cloran
 Exif Version                    : 0231
 Color Space                     : sRGB
 Compression                     : JPEG (old-style)
@@ -25,7 +25,7 @@ Displayed Units Y               : inches
 Current IPTC Digest             : 4ead622ca859e144503ee8753343dc3b
 Coded Character Set             : UTF8
 Application Record Version      : 4
-Copyright Notice                : Russell Cloran
+Copyright Notice                : R Cloran
 Photoshop Thumbnail             : (Binary data 20391 bytes, use -b option to extract)
 IPTC Digest                     : 4ead622ca859e144503ee8753343dc3b
 Profile CMM Type                : Linotronic
@@ -72,7 +72,7 @@ Original Document ID            : 1F6AA9AE61EA5F4F19DC9C8BC0B43B9A
 Document ID                     : xmp.did:1ed1c1ef-c5db-4909-b1c1-89f6d72d76d1
 Instance ID                     : xmp.iid:1ed1c1ef-c5db-4909-b1c1-89f6d72d76d1
 Metadata Date                   : 2023:05:12 08:47:09-07:00
-Rights                          : Russell Cloran
+Rights                          : R Cloran
 DCT Encode Version              : 100
 APP14 Flags 0                   : [14], Encoded with Blend=1 downsampling
 APP14 Flags 1                   : (none)
