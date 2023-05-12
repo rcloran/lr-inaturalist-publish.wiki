@@ -12,6 +12,10 @@ To make things even more tricky, the iNaturalist web interface seems to remove t
 
 If you don't have a root keyword set up, then keywords can't be properly kept up to date. When an identification changes on iNaturalist the plugin doesn't know which keywords are safe to remove, and so the "old" keyword won't be removed and you will end up with incorrect or maybe just duplicate (if an identification gets refined from, say, genus to species) keywords. If you do set a root keyword up, the plugin considers any changes within this root keyword to be safe to make.
 
+### Keyword synonyms are always exported
+
+When keywords are created in Lightroom using the SDK, there is only an option to set whether or not the main keyword is exported; the setting for synonyms being exported is always on. That means that if you choose to set keyword synonyms in this plugin, you will have to change every keyword that is created if you don't want the synonym keyword as part of your exported file. You can edit the keyword by right clicking it in the Keyword List in the library module, `Edit Keyword Tag...` and then unselecting `Export Synonyms`.
+
 ## Mitigations
 
 ### "Only search for photos in"!?
