@@ -1,4 +1,4 @@
-Example metadata in a JPG exported from Lightroom using "Copyright Only" in the metadata section of the export dialog. As reported by [exiftool](https://exiftool.org/).
+Example metadata in a JPG exported from Lightroom using "Copyright Only" in the metadata section of the export dialog. As reported by [exiftool](https://exiftool.org/). Your camera's metadata may differ from this.
 
 ```
 ExifTool Version Number         : 12.60
