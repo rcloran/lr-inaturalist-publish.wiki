@@ -22,3 +22,9 @@ The recommended settings are "All Except Camera & Camera Raw Info", with "Remove
 Note that GPS metadata is controlled by the "Remove Location Info" checkbox, so it is possible to create an export without GPS info even for the settings with a check under GPS.
 
 You can control which metadata is exported in a more fine-grained way with [Jeffrey Friedl's Metadata Wrangler plugin](http://regex.info/blog/lightroom-goodies/metadata-wrangler).
+
+## Private/obscured locations
+
+Lightroom has functionality in the map module to create private locations. When you upload images inside these private locations using this plugin, the actual image file will have no location information, but you can choose (in the settings for the publish service) to set the location on the observation that is created, and an iNaturalist location privacy setting to choose.
+
+To create a private location in Lightroom, open the Map module, and navigate the map to where you would like to create the private location. On the left panel, click the `+` next to `Saved Locations`, name your location, and check the `Private` checkbox. Any photos within that location will now not have their location information included during any export (not just this plugin).
