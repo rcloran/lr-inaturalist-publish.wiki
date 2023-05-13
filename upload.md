@@ -25,6 +25,6 @@ You can control which metadata is exported in a more fine-grained way with [Jeff
 
 ## Private/obscured locations
 
-Lightroom has functionality in the map module to create private locations. When you upload images inside these private locations using this plugin, the actual image file will have no location information, but you can choose (in the settings for the publish service) to set the location on the observation that is created, and an iNaturalist location privacy setting to choose.
+Lightroom has functionality in the map module to create private locations. When you upload images inside these private locations using this plugin, the actual image file will have no location information, but you can choose (in the settings for the publish service) to set the location on the observation that is created, and an iNaturalist location privacy setting to choose. The default for this plugin is to set the location of observations created with images in private locations to "Obscured".
 
 To create a private location in Lightroom, open the Map module, and navigate the map to where you would like to create the private location. On the left panel, click the `+` next to `Saved Locations`, and in the dialog that pops up you can name your location, fine tune the radius, and finally ensure you check the `Private` checkbox. Any photos within that location will now not have their location information included during any export (not just this plugin).
